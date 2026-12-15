@@ -1,6 +1,6 @@
 ### Hi, I'm MioruRin ♡
 
-写点顺手的小工具，偶尔把整座祁连山装进浏览器。
+写点顺手的小工具
 
 [我的仓库](https://github.com/MioruRin?tab=repositories)　·　[MioCompression](https://github.com/MioruRin/MioCompression)　·　[祁连山地图项目](https://github.com/MioruRin/qilian-webgis)
 
