@@ -1,12 +1,8 @@
-<img align="left" width="126" src="assets/mio.svg" alt="歪着头的粉发 Mio">
-
 ### Hi, I'm MioruRin ♡
 
 写点顺手的小工具，偶尔把整座祁连山装进浏览器。
 
 [我的仓库](https://github.com/MioruRin?tab=repositories)　·　[MioCompression](https://github.com/MioruRin/MioCompression)　·　[祁连山地图项目](https://github.com/MioruRin/qilian-webgis)
-
-<br clear="left">
 
 <img align="right" width="82" src="assets/peek.svg" alt='探头的小 Mio'>
 
