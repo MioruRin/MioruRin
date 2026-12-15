@@ -2,8 +2,7 @@
 
 写点顺手的小工具
 
-[我的仓库](https://github.com/MioruRin?tab=repositories)　·　[MioCompression](https://github.com/MioruRin/MioCompression)　·　[祁连山地图项目](https://github.com/MioruRin/qilian-webgis)
-
+[我的仓库](https://github.com/MioruRin?tab=repositories)　·　[MioCompression](https://github.com/MioruRin/MioCompression)　
 <img align="right" width="82" src="assets/peek.svg" alt='探头的小 Mio'>
 
 ### 精选项目 &nbsp; · &nbsp; Projects
